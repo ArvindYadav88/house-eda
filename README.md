@@ -1,22 +1,12 @@
----
-title: House EDA
-emoji: 🏠
-colorFrom: blue
-colorTo: green
-sdk: streamlit
-sdk_version: 1.58.0
-app_file: app.py
-pinned: false
----
 
 # 🏠 House Price EDA Dashboard
 
 Streamlit app to explore House dataset with filters, scatter plots, histograms, correlation heatmap, and location comparison.
 
-## 🚀 Live App Link
+##  Live App Link
 **Try it here: [https://arvindY88-house-eda.hf.space](https://huggingface.co/spaces/arvindY88/house-eda)
 
-## 📊 Features
+## Features
 1.  **Filters**: Total Floor ke hisaab se data filter karo
 2.  **Scatter Plots**: Floor vs Price analysis 
 3.  **Histograms**: Current Floor aur Price ka distribution
@@ -26,7 +16,7 @@ Streamlit app to explore House dataset with filters, scatter plots, histograms, 
 ## 📁 Dataset
 `EDA_House.csv` - House data with Price, Floor, Location, CarpetArea etc.
 
-## 🛠️ Run Locally
+## Run Locally
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
